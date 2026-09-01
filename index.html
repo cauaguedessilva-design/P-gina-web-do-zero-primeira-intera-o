@@ -1,105 +1,241 @@
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial, Helvetica, sans-serif;
-}
+<!DOCTYPE html>
 
-body{
-background:#f5f5f5;
-color:#333;
-transition:0.5s;
-}
+<html lang="pt-BR">
 
-header{
-background:#1e88e5;
-color:white;
-padding:20px;
-display:flex;
-justify-content:space-between;
-align-items:center;
-flex-wrap:wrap;
-}
 
-nav a{
-color:white;
-text-decoration:none;
-margin:10px;
-font-weight:bold;
-}
 
-nav a:hover{
-color:yellow;
-}
+<head>
 
-#modo{
-padding:10px 18px;
-border:none;
-border-radius:8px;
-cursor:pointer;
-}
+<meta charset="UTF-8">
 
-.banner{
-text-align:center;
-padding:70px;
-background:linear-gradient(90deg,#42a5f5,#1565c0);
-color:white;
-}
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-main{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-gap:20px;
-padding:40px;
-}
+<title>Meu Blog Moderno</title>
 
-.card{
-background:white;
-padding:25px;
-border-radius:12px;
-box-shadow:0px 5px 10px rgba(0,0,0,.2);
-transition:.4s;
-}
+<!-- Importando a fonte Inter do Google Fonts para um visual moderno -->
 
-.card:hover{
-transform:translateY(-10px);
-}
+<link rel="preconnect" href="https://fonts.googleapis.com">
 
-.card h2{
-margin-bottom:15px;
-}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-.card p{
-margin-bottom:20px;
-line-height:1.6;
-}
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-.card button{
-background:#1e88e5;
-color:white;
-border:none;
-padding:12px 20px;
-border-radius:8px;
-cursor:pointer;
-}
+<link rel="stylesheet" href="style.css">
 
-.card button:hover{
-background:#0d47a1;
-}
+</head>
 
-footer{
-background:#1e88e5;
-color:white;
-text-align:center;
-padding:20px;
-}
 
-.dark{
-background:#121212;
-color:white;
-}
 
-.dark .card{
-background:#1f1f1f;
-color:white;
-}
+<body>
+
+
+
+<header class="navbar">
+
+<div class="logo">Meu<span>Blog</span></div>
+
+<nav class="nav-links">
+
+<a href="#" class="active">Início</a>
+
+<a href="#">Artigos</a>
+
+<a href="#">Sobre</a>
+
+<a href="#">Contato</a>
+
+</nav>
+
+<button id="modo" class="btn-modo">🌙</button>
+
+</header>
+
+
+
+<section class="banner">
+
+<div class="banner-content">
+
+<h1>Explorando o Desenvolvimento Web</h1>
+
+<p>Artigos semanais sobre HTML, CSS, JavaScript e muito mais.</p>
+
+</div>
+
+</section>
+
+
+
+<main class="container-grid">
+
+
+
+<article class="card">
+
+<div class="card-content">
+
+<span class="tag">HTML</span>
+
+<h2>Meu primeiro artigo</h2>
+
+<p>Este é um exemplo de postagem de blog criada com HTML semântico. Aqui você poderá escrever seus textos e compartilhar conhecimento.</p>
+
+<button class="btn-ler-mais">Ler mais</button>
+
+</div>
+
+
+
+<div class="interacoes">
+
+<div class="botoes-feedback">
+
+<button class="btn-curtir">👍 <span class="contador-curtir">0</span></button>
+
+<button class="btn-nao-curtir">👎 <span class="contador-nao-curtir">0</span></button>
+
+</div>
+
+
+
+<div class="secao-comentarios">
+
+<h4>Comentários</h4>
+
+<div class="lista-comentarios"></div>
+
+<div class="form-comentario">
+
+<input type="text" placeholder="Escreva um comentário..." class="input-comentario">
+
+<button class="btn-enviar-comentario">Enviar</button>
+
+</div>
+
+</div>
+
+</div>
+
+</article>
+
+
+
+<article class="card">
+
+<div class="card-content">
+
+<span class="tag">CSS</span>
+
+<h2>Aprendendo CSS</h2>
+
+<p>O CSS é responsável por transformar estruturas simples em interfaces bonitas, responsivas e organizadas usando Flexbox e Grid.</p>
+
+<button class="btn-ler-mais">Ler mais</button>
+
+</div>
+
+
+
+<div class="interacoes">
+
+<div class="botoes-feedback">
+
+<button class="btn-curtir">👍 <span class="contador-curtir">0</span></button>
+
+<button class="btn-nao-curtir">👎 <span class="contador-nao-curtir">0</span></button>
+
+</div>
+
+
+
+<div class="secao-comentarios">
+
+<h4>Comentários</h4>
+
+<div class="lista-comentarios"></div>
+
+<div class="form-comentario">
+
+<input type="text" placeholder="Escreva um comentário..." class="input-comentario">
+
+<button class="btn-enviar-comentario">Enviar</button>
+
+</div>
+
+</div>
+
+</div>
+
+</article>
+
+
+
+<article class="card">
+
+<div class="card-content">
+
+<span class="tag">JavaScript</span>
+
+<h2>JavaScript Moderno</h2>
+
+<p>Com JavaScript podemos criar animações dinâmicas, manipular o DOM, validar formulários e construir aplicações web completas.</p>
+
+<button class="btn-ler-mais">Ler mais</button>
+
+</div>
+
+
+
+<div class="interacoes">
+
+<div class="botoes-feedback">
+
+<button class="btn-curtir">👍 <span class="contador-curtir">0</span></button>
+
+<button class="btn-nao-curtir">👎 <span class="contador-nao-curtir">0</span></button>
+
+</div>
+
+
+
+<div class="secao-comentarios">
+
+<h4>Comentários</h4>
+
+<div class="lista-comentarios"></div>
+
+<div class="form-comentario">
+
+<input type="text" placeholder="Escreva um comentário..." class="input-comentario">
+
+<button class="btn-enviar-comentario">Enviar</button>
+
+</div>
+
+</div>
+
+</div>
+
+</article>
+
+
+
+</main>
+
+
+
+<footer>
+
+<p>&copy; 2026 - Meu Blog | Desenvolvido com dedicação por Cauã</p>
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+
+
+</html>
